@@ -1,18 +1,18 @@
 {
-  "checkedAt": "2026-11-24T00:58:42.994334+00:00",
+  "checkedAt": "2026-11-29T02:12:20.642789+00:00",
   "mode": "V5 3 CLUBS",
   "sources": [
     {
       "club": "Arsenal",
       "url": "https://www.arsenal.com/tickets/men",
       "ok": true,
-      "sha256": "12128cab95331e4e"
+      "sha256": "b8b73557b5845c2b"
     },
     {
       "club": "Arsenal",
       "url": "https://help.arsenal.com/support/solutions/articles/101000578825-home-tickets",
       "ok": true,
-      "sha256": "92604d3a7cc587aa"
+      "sha256": "a5db2301b32864c5"
     },
     {
       "club": "Chelsea",
@@ -24,51 +24,57 @@
       "club": "Manchester City",
       "url": "https://www.mancity.com/news/mens/ticket-news",
       "ok": true,
-      "sha256": "d970e83bdbbd4836"
+      "sha256": "65cc9b7bb09869b8"
     }
   ],
   "evidence": [
     {
+      "match": "Manchester City v PSG",
+      "url": "https://www.mancity.com/tickets/mens/man-city-v-psg-14-oct-2026",
+      "matchTicketStatus": "COMING SOON",
+      "excerpt": "Tickets Match ticket Sign up to be notified when tickets for this fixture become available Notify Me "
+    },
+    {
       "match": "Manchester City v AEK Athens",
       "url": "https://www.mancity.com/tickets/mens/man-city-v-aek-athens-20-oct-2026",
-      "matchTicketStatus": "BUY NOW",
-      "excerpt": "Tickets Match ticket On sale to all supporters with 1 previous purchase at the Etihad Stadium. Up to 4 tickets per supporter (3 additional for members on the UEFA Cup Scheme). BUY NOW "
+      "matchTicketStatus": "COMING SOON",
+      "excerpt": "Tickets Match ticket Sign up to be notified when tickets for this fixture become available Notify Me "
     },
     {
       "match": "Manchester City v Brighton & Hove Albion",
       "url": "https://www.mancity.com/tickets/mens/man-city-v-brighton-31-oct-2026",
-      "matchTicketStatus": null,
-      "excerpt": "Tickets Match ticket Tickets are now on general sale. Four tickets per Member (additional three for Season Ticket Members). BUY TICKETS "
+      "matchTicketStatus": "BUY NOW",
+      "excerpt": "Tickets Match ticket Tickets on sale to Premium, Matchday and Junior Members. Four tickets per Member (additional three for Season Ticket Members). BUY TICKETS "
     },
     {
       "match": "Manchester City v Fulham",
       "url": "https://www.mancity.com/tickets/mens/man-city-v-fulham-21-nov-2026",
-      "matchTicketStatus": null,
-      "excerpt": "Tickets Match ticket Tickets for this fixture are on general sale, 4 tickets per supporter (3 for Season Ticket Members). BUY NOW "
+      "matchTicketStatus": "BUY NOW",
+      "excerpt": "Tickets Match ticket Tickets on sale to Premium, Matchday and Junior Members. Four tickets per Member (additional three for Season Ticket Members). BUY TICKETS "
     },
     {
       "match": "Manchester City v Napoli",
       "url": "https://www.mancity.com/tickets/mens/man-city-v-napoli-24-nov-2026",
-      "matchTicketStatus": null,
-      "excerpt": "Tickets Match ticket Tickets for this fixture are now on general sale. 4 tickets per supporter (3 for members on the UEFA cup scheme) Buy Tickets "
+      "matchTicketStatus": "COMING SOON",
+      "excerpt": "Tickets Match ticket Sign up to be notified when tickets for this fixture become available Notify Me "
     },
     {
       "match": "Manchester City v Chelsea",
       "url": "https://www.mancity.com/tickets/mens/man-city-v-chelsea-12-dec-2026",
       "matchTicketStatus": "BUY NOW",
-      "excerpt": "Tickets Match ticket Tickets on sale to new and existing Premium, Matchday and Junior members. One ticket per person. BUY NOW "
+      "excerpt": "Tickets Match ticket Tickets on sale to Premium, Matchday and Junior Members. One ticket per Member. BUY TICKETS "
     },
     {
       "match": "Manchester City v Tottenham Hotspur",
       "url": "https://www.mancity.com/tickets/mens/man-city-v-spurs-2-jan-2027",
       "matchTicketStatus": "BUY NOW",
-      "excerpt": "Tickets Match ticket Tickets on sale to Premium, Matchday and Junior Members. One ticket per Member. BUY NOW "
+      "excerpt": "Tickets Match ticket Tickets on sale to Premium, Matchday and Junior Members. One ticket per Member. BUY TICKETS "
     },
     {
       "match": "Manchester City v Nottingham Forest",
       "url": "https://www.mancity.com/tickets/mens/man-city-v-n-forest-16-jan-2027",
       "matchTicketStatus": "BUY NOW",
-      "excerpt": "Tickets Match ticket Tickets on sale to Premium, Matchday and Junior Members. Four tickets per Member (additional three for Season Ticket Members). BUY NOW "
+      "excerpt": "Tickets Match ticket Tickets on sale to Premium, Matchday and Junior Members. Four tickets per Member (additional three for Season Ticket Members). BUY TICKETS "
     },
     {
       "match": "Manchester City v Sporting CP",
@@ -80,7 +86,7 @@
       "match": "Manchester City v Arsenal",
       "url": "https://www.mancity.com/tickets/mens/man-city-v-arsenal-30-jan-2027",
       "matchTicketStatus": "BUY NOW",
-      "excerpt": "Tickets Match ticket Tickets on sale to Premium, Matchday and Junior Members who purchased 3&#x2B; home Premier League fixtures across the 2024/25 and 2025/26 seasons. BUY NOW "
+      "excerpt": "Tickets Match ticket Tickets on sale to Premium, Matchday and Junior Members who purchased 3&#x2B; home Premier League fixtures across the 2024/25 and 2025/26 seasons. One ticket per Member. BUY TICKETS "
     },
     {
       "match": "Manchester City v Everton",
@@ -167,11 +173,32 @@
   ],
   "changes": [
     {
-      "match": "Manchester City v Chelsea",
+      "match": "Manchester City v PSG",
+      "field": "ticketStatus",
+      "old": "BUY NOW",
+      "new": "COMING SOON",
+      "url": "https://www.mancity.com/tickets/mens/man-city-v-psg-14-oct-2026"
+    },
+    {
+      "match": "Manchester City v AEK Athens",
+      "field": "ticketStatus",
+      "old": "BUY NOW",
+      "new": "COMING SOON",
+      "url": "https://www.mancity.com/tickets/mens/man-city-v-aek-athens-20-oct-2026"
+    },
+    {
+      "match": "Manchester City v Fulham",
       "field": "ticketStatus",
       "old": "COMING SOON",
       "new": "BUY NOW",
-      "url": "https://www.mancity.com/tickets/mens/man-city-v-chelsea-12-dec-2026"
+      "url": "https://www.mancity.com/tickets/mens/man-city-v-fulham-21-nov-2026"
+    },
+    {
+      "match": "Manchester City v Napoli",
+      "field": "ticketStatus",
+      "old": "BUY NOW",
+      "new": "COMING SOON",
+      "url": "https://www.mancity.com/tickets/mens/man-city-v-napoli-24-nov-2026"
     }
   ],
   "skipped": [
@@ -201,16 +228,6 @@
       "attempts": [
         {
           "url": "https://www.mancity.com/tickets/mens/man-city-v-sunderland-20-sep-2026",
-          "reason": "HTTP Error 404: Not Found"
-        }
-      ]
-    },
-    {
-      "match": "Manchester City v PSG",
-      "reason": "no verified fixture page",
-      "attempts": [
-        {
-          "url": "https://www.mancity.com/tickets/mens/man-city-v-psg-14-oct-2026",
           "reason": "HTTP Error 404: Not Found"
         }
       ]
