@@ -1,18 +1,18 @@
 {
-  "checkedAt": "2026-11-29T10:35:22.863211+00:00",
+  "checkedAt": "2026-12-07T13:42:54.113859+00:00",
   "mode": "V5 3 CLUBS",
   "sources": [
     {
       "club": "Arsenal",
       "url": "https://www.arsenal.com/tickets/men",
       "ok": true,
-      "sha256": "b8b73557b5845c2b"
+      "sha256": "ddb0327a37af97a6"
     },
     {
       "club": "Arsenal",
       "url": "https://help.arsenal.com/support/solutions/articles/101000578825-home-tickets",
       "ok": true,
-      "sha256": "8cd03e4e568ab217"
+      "sha256": "aa3f37ee58ee8c16"
     },
     {
       "club": "Chelsea",
@@ -24,7 +24,7 @@
       "club": "Manchester City",
       "url": "https://www.mancity.com/news/mens/ticket-news",
       "ok": true,
-      "sha256": "17cc2cd2a3899203"
+      "sha256": "b06b61683bd475ca"
     }
   ],
   "evidence": [
@@ -56,7 +56,7 @@
       "match": "Manchester City v Chelsea",
       "url": "https://www.mancity.com/tickets/mens/man-city-v-chelsea-12-dec-2026",
       "matchTicketStatus": "BUY NOW",
-      "excerpt": "Tickets Match ticket Tickets on sale to new and existing Premium, Matchday and Junior members. One ticket per person. BUY NOW "
+      "excerpt": "Tickets Match ticket Tickets on sale to new and existing Premium, Matchday and Junior members. Four tickets ticket per person (three for Season Ticket members) BUY NOW "
     },
     {
       "match": "Manchester City v Tottenham Hotspur",
@@ -73,8 +73,8 @@
     {
       "match": "Manchester City v Sporting CP",
       "url": "https://www.mancity.com/tickets/mens/man-city-v-sporting-27-jan-2027",
-      "matchTicketStatus": "COMING SOON",
-      "excerpt": "Tickets Match ticket Sign up to be notified when tickets for this fixture become available Notify Me "
+      "matchTicketStatus": "BUY NOW",
+      "excerpt": "Tickets Match ticket Tickets on sale to Season Ticket holders and members on the UEFA cup scheme. 4 tickets per person. BUY NOW "
     },
     {
       "match": "Manchester City v Arsenal",
@@ -167,11 +167,11 @@
   ],
   "changes": [
     {
-      "match": "Manchester City v AEK Athens",
+      "match": "Manchester City v Sporting CP",
       "field": "ticketStatus",
       "old": "COMING SOON",
       "new": "BUY NOW",
-      "url": "https://www.mancity.com/tickets/mens/man-city-v-aek-athens-20-oct-2026"
+      "url": "https://www.mancity.com/tickets/mens/man-city-v-sporting-27-jan-2027"
     }
   ],
   "skipped": [
