@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-07T13:42:54.113859+00:00",
+  "checkedAt": "2026-12-09T01:54:25.745982+00:00",
   "mode": "V5 3 CLUBS",
   "sources": [
     {
@@ -12,7 +12,7 @@
       "club": "Arsenal",
       "url": "https://help.arsenal.com/support/solutions/articles/101000578825-home-tickets",
       "ok": true,
-      "sha256": "aa3f37ee58ee8c16"
+      "sha256": "cc5cdbca72b08ed8"
     },
     {
       "club": "Chelsea",
@@ -24,7 +24,7 @@
       "club": "Manchester City",
       "url": "https://www.mancity.com/news/mens/ticket-news",
       "ok": true,
-      "sha256": "b06b61683bd475ca"
+      "sha256": "bfc04267f9c7111d"
     }
   ],
   "evidence": [
@@ -61,8 +61,8 @@
     {
       "match": "Manchester City v Tottenham Hotspur",
       "url": "https://www.mancity.com/tickets/mens/man-city-v-spurs-2-jan-2027",
-      "matchTicketStatus": "BUY NOW",
-      "excerpt": "Tickets Match ticket Tickets on sale to Premium, Matchday and Junior Members. One ticket per Member. BUY NOW "
+      "matchTicketStatus": "COMING SOON",
+      "excerpt": "Tickets Match ticket More tickets will be released Monday 14 December, 14:00 (UK). Tickets will be on sale to Premium, Matchday and Junior Members. One ticket per Member. NOTIFY ME "
     },
     {
       "match": "Manchester City v Nottingham Forest",
@@ -74,7 +74,7 @@
       "match": "Manchester City v Sporting CP",
       "url": "https://www.mancity.com/tickets/mens/man-city-v-sporting-27-jan-2027",
       "matchTicketStatus": "BUY NOW",
-      "excerpt": "Tickets Match ticket Tickets on sale to Season Ticket holders and members on the UEFA cup scheme. 4 tickets per person. BUY NOW "
+      "excerpt": "Tickets Match ticket Tickets on sale to Premium, Matchday, and Junior members. 4 tickets per person. BUY NOW "
     },
     {
       "match": "Manchester City v Arsenal",
@@ -167,11 +167,11 @@
   ],
   "changes": [
     {
-      "match": "Manchester City v Sporting CP",
+      "match": "Manchester City v Tottenham Hotspur",
       "field": "ticketStatus",
-      "old": "COMING SOON",
-      "new": "BUY NOW",
-      "url": "https://www.mancity.com/tickets/mens/man-city-v-sporting-27-jan-2027"
+      "old": "BUY NOW",
+      "new": "COMING SOON",
+      "url": "https://www.mancity.com/tickets/mens/man-city-v-spurs-2-jan-2027"
     }
   ],
   "skipped": [
