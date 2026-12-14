@@ -1,18 +1,18 @@
 {
-  "checkedAt": "2026-12-09T01:54:25.745982+00:00",
+  "checkedAt": "2026-12-14T17:36:06.050632+00:00",
   "mode": "V5 3 CLUBS",
   "sources": [
     {
       "club": "Arsenal",
       "url": "https://www.arsenal.com/tickets/men",
       "ok": true,
-      "sha256": "ddb0327a37af97a6"
+      "sha256": "5392600f260280b7"
     },
     {
       "club": "Arsenal",
       "url": "https://help.arsenal.com/support/solutions/articles/101000578825-home-tickets",
       "ok": true,
-      "sha256": "cc5cdbca72b08ed8"
+      "sha256": "b5cabb6f25824395"
     },
     {
       "club": "Chelsea",
@@ -24,7 +24,7 @@
       "club": "Manchester City",
       "url": "https://www.mancity.com/news/mens/ticket-news",
       "ok": true,
-      "sha256": "bfc04267f9c7111d"
+      "sha256": "a123c5e3a76b275f"
     }
   ],
   "evidence": [
@@ -56,13 +56,13 @@
       "match": "Manchester City v Chelsea",
       "url": "https://www.mancity.com/tickets/mens/man-city-v-chelsea-12-dec-2026",
       "matchTicketStatus": "BUY NOW",
-      "excerpt": "Tickets Match ticket Tickets on sale to new and existing Premium, Matchday and Junior members. Four tickets ticket per person (three for Season Ticket members) BUY NOW "
+      "excerpt": "Tickets Match ticket Tickets on sale to all fans. Four tickets ticket per person (three for Season Ticket members) BUY NOW "
     },
     {
       "match": "Manchester City v Tottenham Hotspur",
       "url": "https://www.mancity.com/tickets/mens/man-city-v-spurs-2-jan-2027",
-      "matchTicketStatus": "COMING SOON",
-      "excerpt": "Tickets Match ticket More tickets will be released Monday 14 December, 14:00 (UK). Tickets will be on sale to Premium, Matchday and Junior Members. One ticket per Member. NOTIFY ME "
+      "matchTicketStatus": "BUY NOW",
+      "excerpt": "Tickets Match ticket Tickets are now on sale to new and existing Premium, Matchday and Junior members. Four tickets per person. BUY NOW "
     },
     {
       "match": "Manchester City v Nottingham Forest",
@@ -74,7 +74,7 @@
       "match": "Manchester City v Sporting CP",
       "url": "https://www.mancity.com/tickets/mens/man-city-v-sporting-27-jan-2027",
       "matchTicketStatus": "BUY NOW",
-      "excerpt": "Tickets Match ticket Tickets on sale to Premium, Matchday, and Junior members. 4 tickets per person. BUY NOW "
+      "excerpt": "Tickets Match ticket Tickets on sale to all fans. 4 tickets per person. BUY NOW "
     },
     {
       "match": "Manchester City v Arsenal",
@@ -169,8 +169,8 @@
     {
       "match": "Manchester City v Tottenham Hotspur",
       "field": "ticketStatus",
-      "old": "BUY NOW",
-      "new": "COMING SOON",
+      "old": "COMING SOON",
+      "new": "BUY NOW",
       "url": "https://www.mancity.com/tickets/mens/man-city-v-spurs-2-jan-2027"
     }
   ],
